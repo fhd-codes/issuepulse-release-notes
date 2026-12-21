@@ -4,6 +4,17 @@ Every IssuePulse release, newest first. Each entry links to its full release not
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org).
 
+## [1.4.0] — 2026-12-21
+
+Connect Claude or another AI tool to IssuePulse and work with your topics, links and results without leaving the chat. [Full release notes →](releases/v1/v1.4.0.md)
+
+### Added
+- A new **AI tools** tab under Settings. Make a connection, choose what it can do, and paste its key into your AI tool.
+- Your AI tool can create a topic and hand back its links in Plain, Linked, Markdown or Embed, ready to paste into an article.
+- It can also edit topics, register issues, and read results, trends, issue scores, your weekly summary, reader comments and a preview of your export.
+- Each connection is read only, read and write, or full. Only a full connection can delete anything, and deleting always asks you first.
+- A list of your connections and a record of what your AI created, changed or deleted.
+
 ## [1.3.1] — 2026-11-23
 
 The app and the pricing page now only describe features that IssuePulse has or plans. [Full release notes →](releases/v1/v1.3.1.md)

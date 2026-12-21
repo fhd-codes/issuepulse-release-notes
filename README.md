@@ -6,12 +6,13 @@ Public release notes for [IssuePulse](https://app.issuepulse.io), one-click feed
 
 ## Latest release
 
-**[v1.3.1](releases/v1/v1.3.1.md)** — 23 November 2026 — The app and the pricing page now only describe features IssuePulse has or plans.
+**[v1.4.0](releases/v1/v1.4.0.md)** — 21 December 2026 — Connect Claude or another AI tool to IssuePulse and work with your topics, links and results from the chat.
 
 ## All releases
 
 | Version | Date | Type | Summary |
 |---|---|---|---|
+| [v1.4.0](releases/v1/v1.4.0.md) | 2026-12-21 | Minor | AI tools: connect Claude and others to create topics, get links and read results; access levels; deleting asks first |
 | [v1.3.1](releases/v1/v1.3.1.md) | 2026-11-23 | Patch | Reader map placeholder removed; pricing cards list the right planned features |
 | [v1.3.0](releases/v1/v1.3.0.md) | 2026-11-03 | Minor | Faster dashboard; loading previews on every page; busy states for search and saving |
 | [v1.2.0](releases/v1/v1.2.0.md) | 2026-10-20 | Minor | Issues, issue scores, sponsored vs regular, weekly summary, CSV export |
